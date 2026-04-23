@@ -144,8 +144,7 @@ python run.py
 Пример запуска через Docker:
 
 ```
-docker build -t telegram-bot .
-docker run -d --env-file .env telegram-bot
+docker compose up -d
 ```
 
 ---
